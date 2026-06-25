@@ -1,0 +1,23 @@
+# Entorno Virtual
+.venv/
+venv/
+ENV/
+
+# Variables de Entorno (Contienen credenciales)
+.env
+
+# Bases de datos y archivos de datos crudos/procesados
+data/
+*.db
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
